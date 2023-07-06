@@ -1,0 +1,1 @@
+there's not much space in the sidebars
